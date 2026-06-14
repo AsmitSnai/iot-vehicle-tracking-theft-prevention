@@ -1,0 +1,14 @@
+# Python environment files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project generated data logs
+data/telemetry_history.csv
